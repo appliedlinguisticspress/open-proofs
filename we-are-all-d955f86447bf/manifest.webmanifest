@@ -1,0 +1,29 @@
+{
+  "name": "We Are All (Subject-Specific) Language Teachers · Applied Linguistics Press",
+  "short_name": "We Are All (Su",
+  "description": "“We are all language teachers!” But what does this mean in practice? This book explores the role of language in teaching and learning in content subjects, as we highlight how disciplinary literacies shape the construction and communication of knowledge.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#035472",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
