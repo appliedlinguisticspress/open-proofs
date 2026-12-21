@@ -598,6 +598,14 @@ details.answer > div { margin-top: 0.5em; padding: 0.6em 0.9em; background: var(
 .l-sec > h2 { margin: 0; font: 700 0.8rem/1.6 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
 .l-sec .body { max-width: 46rem; }
 .about p { margin: 0 0 1em; font-size: 1.2rem; line-height: 1.65; }
+.praise { margin: 0 0 1.25rem; padding: 1.1rem 1.35rem; background: var(--surface); border-left: 3px solid var(--book-accent); border-radius: 0 var(--radius) var(--radius) 0; }
+.praise:last-child { margin-bottom: 0; }
+.praise blockquote { margin: 0; font-style: italic; font-size: 1.05rem; line-height: 1.65; }
+.praise blockquote p { margin: 0 0 0.75em; } .praise blockquote p:last-child { margin: 0; }
+.praise blockquote em { font-style: normal; }
+.praise figcaption { margin-top: 0.75rem; font: 600 0.95rem/1.4 var(--sans); color: var(--ink-2); }
+.praise figcaption::before { content: "— "; }
+.praise .aff { font-weight: 400; color: var(--muted); }
 .toc-list { list-style: none; margin: 0; padding: 0; counter-reset: none; }
 .toc-list > li { border-top: 1px solid var(--line); }
 .toc-list > li:first-child { border-top: 0; }
