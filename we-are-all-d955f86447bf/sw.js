@@ -1,5 +1,5 @@
 /* ALP web reader — offline reading. Pages: network first, cached copy when offline. Assets: cache first. */
-const CACHE = 'alp-We_Are_All-8e85156ed2';
+const CACHE = 'alp-We_Are_All-e944ba6833';
 const PRECACHE = ["./","index.html","search.html","404.html","about-the-authors.html","foreword.html","chapter-1.html","chapter-2.html","chapter-3.html","chapter-4.html","chapter-5.html","chapter-6.html","references.html","assets/site.css","assets/alp-web.js","assets/refs.js","assets/search-index.js","assets/icon.svg","cover-480.jpg","assets/book.css","fonts/dm-serif-display-400-italic-latin.woff2","fonts/dm-serif-display-400-normal-latin.woff2","fonts/literata-400-italic-latin.woff2","fonts/literata-400-normal-latin.woff2","fonts/source-sans-3-400-italic-latin.woff2","fonts/source-sans-3-400-normal-latin.woff2","fonts/literata-600-normal-latin-logo.woff2"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
