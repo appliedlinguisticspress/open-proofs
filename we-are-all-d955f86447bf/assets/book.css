@@ -32,3 +32,7 @@ caption .num, figcaption .num { color: var(--book-accent-text); font-weight: 600
 main a { overflow-wrap: anywhere; }
 /* "Acknowledgements" in the Foreword heading is wider than a phone at the largest text size */
 main h1, main h2 { hyphens: auto; overflow-wrap: break-word; }
+
+/* ORCID iDs after each biography */
+.orcid-line { margin: -0.6em 0 1.6em; font: 400 0.9rem/1.5 var(--sans); }
+.orcid-icon { width: 1rem; height: 1rem; margin-right: 0.4rem; vertical-align: -0.15em; }
